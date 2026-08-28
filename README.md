@@ -69,9 +69,7 @@ Novexa-Task-16-Interactive-Data-Analytics-Dashboard/
     ├── dashboard_overview.png       # Dashboard overview screenshot
     └── dashboard_analysis.png       # Analysis view screenshot
 Installation
-# Clone the repository
-git clone https://github.com/yourusername/Novexa-Task-16-Interactive-Data-Analytics-Dashboard.git
-cd Novexa-Task-16-Interactive-Data-Analytics-Dashboard
+
 
 # Create a virtual environment (optional but recommended)
 python -m venv venv
