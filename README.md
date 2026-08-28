@@ -80,7 +80,7 @@ venv\Scripts\activate  # Windows
 pip install -r requirements.txt
 How to Run the Streamlit App
 streamlit run app.py
-The dashboard will open automatically in your default browser at http://localhost:8501.
+
 
 Dataset Source
 The dataset (dataset.csv) is a comprehensive synthetic retail dataset generated to represent realistic e-commerce transactions. It includes diverse product categories, geographic regions, customer segments, and temporal patterns suitable for business analytics.
